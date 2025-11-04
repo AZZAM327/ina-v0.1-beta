@@ -1,0 +1,38 @@
+{
+  "ina-demo": {
+    "source": "local",
+    "path": "C:/Users/azzam/Downloads/ina-demo"
+  },
+  "tools-pack": {
+    "source": "zip",
+    "path": "C:/Users/azzam/Downloads/tools-pack.zip"
+  },
+  "mytool": {
+    "source": "url",
+    "path": "https://example.com/mytool.zip"
+  },
+  "car-racing-3d": {
+    "source": "url",
+    "path": "https://example.com/car-racing-3d.exe"
+  },
+  "config-template": {
+    "source": "url",
+    "path": "https://example.com/config.json"
+  },
+  "audio-pack": {
+    "source": "url",
+    "path": "https://example.com/soundtrack.mp3"
+  },
+  "doc-guide": {
+    "source": "url",
+    "path": "https://example.com/guide.txt"
+  },
+  "image-assets": {
+    "source": "zip",
+    "path": "C:/Users/azzam/Downloads/image-assets.zip"
+  },
+  "legacy-tool": {
+    "source": "local",
+    "path": "D:/arsip/legacy-tool"
+  }
+}
